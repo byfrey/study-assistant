@@ -1,0 +1,19 @@
+# Copy to config.toml and keep only what you want to change.
+name = "Alex"
+work_minutes = 30
+break_minutes = 10
+
+# GPIO pins (BCM numbers), 0 = not connected
+button_work = 22   # D0 on a pi-top [4]
+button_break = 24  # D1
+led = 26           # D2
+buzzer = 5         # D3
+air_sensor = true   # SGP30
+step_sensor = true  # BMA456
+
+# eCO2 in ppm
+air_warning = 600
+air_critical = 800
+
+# Only for a second Raspberry Pi that counts steps. Also set STUDY_TOKEN on both.
+# port = 8765

@@ -1,0 +1,5 @@
+# Only needed on the Raspberry Pi. The simulation runs without them.
+gpiozero>=2.0
+lgpio>=0.2
+adafruit-circuitpython-sgp30>=3.0  # air sensor
+smbus2>=0.4  # step sensor
